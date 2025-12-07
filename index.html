@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RAVERA STORE</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo"> RAVERA STORE </div>
+    <nav>
+        <a href="#" onclick="showHome()">Home</a>
+        <a href="#" onclick="showCartPage()">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+</header>
+
+<!-- ===== SEARCH + CATEGORY ===== -->
+<div class="product-controls">
+    <input type="text" id="searchInput" placeholder="Search products...">
+
+    <div class="categories">
+        <button class="cat-btn active" data-category="all">All</button>
+        <button class="cat-btn" data-category="men">Men</button>
+        <button class="cat-btn" data-category="women">Women</button>
+        <button class="cat-btn" data-category="shoes">Shoes</button>
+        <button class="cat-btn" data-category="accessories">Accessories</button>
+    </div>
+</div>
+
+<!-- ===== PRODUCTS GRID ===== -->
+<div class="products-grid" id="productGrid"></div>
+
+<!-- ===== CART PAGE ===== -->
+<div class="cart-page" id="cartPage" style="display:none;">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Total: $<span id="totalPrice">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
